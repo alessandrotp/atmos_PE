@@ -1,0 +1,4 @@
+grade,family,density_g_cm3,melt_index_g_10min,comonomer,comonomer_wt_frac,additive_wt_frac,technology,operating_days_per_year,global_conversion,labour_cost_per_year,steam_supply,steam_t_per_t,nitrogen_nm3_per_t,flare_efficiency
+HDPE,HDPE,0.955,0.3,1-hexene,0.005,0.002,Slurry loop,335,0.985,5000000,purchased,0.40,15,0.98
+LLDPE,LLDPE,0.918,1.0,1-butene,0.080,0.002,Gas-phase fluidised bed,335,0.980,4500000,purchased,0.15,30,0.98
+LDPE,LDPE,0.923,0.75,none,0.000,0.001,High-pressure tubular,340,0.975,6000000,site_boiler,0.05,5,0.98

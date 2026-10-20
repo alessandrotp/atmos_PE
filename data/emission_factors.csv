@@ -1,0 +1,6 @@
+item,value,unit,scope,region,year,source
+hydrocarbon_combustion,3137.5,kg CO2e/t,1,-,-,Stoichiometry for CnH2n (olefins and PE): 44.01/14.027 t CO2 per t
+electricity,0.25,kg CO2e/kWh,2,EU grid average,2024,Illustrative assumption - to verify
+steam,200,kg CO2e/t,2,NW Europe,2024,Illustrative assumption (natural-gas boiler) - to verify
+cooling_water,0.02,kg CO2e/m3,2,NW Europe,2024,Illustrative assumption (pumping + cooling tower) - to verify
+nitrogen,0.08,kg CO2e/Nm3,2,NW Europe,2024,Illustrative assumption (air separation power) - to verify

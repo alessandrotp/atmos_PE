@@ -1,0 +1,16 @@
+item,value,unit,scope,region,year,source
+ethylene,1000,USD/t,,NW Europe,2024,Illustrative assumption - to verify
+1-butene,1300,USD/t,,NW Europe,2024,Illustrative assumption - to verify
+1-hexene,1700,USD/t,,NW Europe,2024,Illustrative assumption - to verify
+chromium catalyst,20000,USD/t,,NW Europe,2024,Illustrative assumption - to verify
+Ziegler-Natta catalyst,50000,USD/t,,NW Europe,2024,Illustrative assumption - to verify
+organic peroxide initiator,6000,USD/t,,NW Europe,2024,Illustrative assumption - to verify
+additives,4000,USD/t,,NW Europe,2024,Illustrative assumption - to verify
+electricity,0.10,USD/kWh,,NW Europe,2024,Illustrative assumption - to verify
+cooling_water,0.04,USD/m3,,NW Europe,2024,Illustrative assumption - to verify
+steam,30,USD/t,,NW Europe,2024,Illustrative assumption - to verify
+nitrogen,0.12,USD/Nm3,,NW Europe,2024,Illustrative assumption - to verify
+fuel_gas,350,USD/t,,NW Europe,2024,Illustrative assumption (fuel value) - to verify
+wax,500,USD/t,,NW Europe,2024,Illustrative assumption - to verify
+off-spec,800,USD/t,,NW Europe,2024,Illustrative assumption - to verify
+oligomer oil,400,USD/t,,NW Europe,2024,Illustrative assumption - to verify

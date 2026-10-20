@@ -1,0 +1,10 @@
+technology,name,fraction,destination,source
+Slurry loop,purge gas,0.55,fuel_gas,Illustrative assumption - to verify
+Slurry loop,wax,0.25,sold,Illustrative assumption - to verify
+Slurry loop,off-spec,0.20,sold,Illustrative assumption - to verify
+Gas-phase fluidised bed,purge gas,0.65,flare,Illustrative assumption - to verify
+Gas-phase fluidised bed,off-spec,0.25,sold,Illustrative assumption - to verify
+Gas-phase fluidised bed,polymer fines,0.10,incinerated,Illustrative assumption - to verify
+High-pressure tubular,purge gas,0.60,fuel_gas,Illustrative assumption - to verify
+High-pressure tubular,oligomer oil,0.25,sold,Illustrative assumption - to verify
+High-pressure tubular,off-spec,0.15,sold,Illustrative assumption - to verify

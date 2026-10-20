@@ -1,0 +1,83 @@
+technology,equipment,type,parameter,value,unit,source
+Slurry loop,Loop reactor,reactor,reactor_type,loop,,Illustrative assumption - to verify
+Slurry loop,Loop reactor,reactor,mode,isothermal,,Illustrative assumption - to verify
+Slurry loop,Loop reactor,reactor,phase,slurry (isobutane diluent),,Illustrative assumption - to verify
+Slurry loop,Loop reactor,reactor,temperature_C,100,C,Illustrative assumption - to verify
+Slurry loop,Loop reactor,reactor,pressure_bar,41,bar,Illustrative assumption - to verify
+Slurry loop,Loop reactor,reactor,residence_time_h,1.0,h,Illustrative assumption - to verify
+Slurry loop,Loop reactor,reactor,catalyst,chromium catalyst,,Illustrative assumption - to verify
+Slurry loop,Loop reactor,reactor,catalyst_kg_per_t,0.20,kg/t PE,Illustrative assumption - to verify
+Slurry loop,Loop reactor,reactor,dH_reaction_MJ_per_kg,3.6,MJ/kg monomer,Heat of polymerisation of ethylene (~100 kJ/mol) - to verify
+Slurry loop,Loop reactor,reactor,maintenance_cost_per_year,1500000,USD/yr,Illustrative assumption - to verify
+Slurry loop,Loop jacket,heat_removal,method,jacket,,Illustrative assumption - to verify
+Slurry loop,Loop jacket,heat_removal,cw_T_in_C,30,C,Illustrative assumption - to verify
+Slurry loop,Loop jacket,heat_removal,cw_T_out_C,40,C,Illustrative assumption - to verify
+Slurry loop,Loop jacket,heat_removal,maintenance_cost_per_year,300000,USD/yr,Illustrative assumption - to verify
+Slurry loop,Feed and flash-gas compressor,compressor,method,isentropic,,Illustrative assumption - to verify
+Slurry loop,Feed and flash-gas compressor,compressor,throughput_t_per_t_feed,1.3,t gas/t monomer feed,Illustrative assumption - to verify
+Slurry loop,Feed and flash-gas compressor,compressor,suction_bar,15,bar,Illustrative assumption - to verify
+Slurry loop,Feed and flash-gas compressor,compressor,inlet_T_C,35,C,Illustrative assumption - to verify
+Slurry loop,Feed and flash-gas compressor,compressor,k_cp_cv,1.24,-,Ethylene heat-capacity ratio (ideal gas) - to verify
+Slurry loop,Feed and flash-gas compressor,compressor,molar_mass_kg_kmol,28.05,kg/kmol,Ethylene molar mass
+Slurry loop,Feed and flash-gas compressor,compressor,stages,2,-,Illustrative assumption - to verify
+Slurry loop,Feed and flash-gas compressor,compressor,eta_isentropic,0.78,-,Illustrative assumption - to verify
+Slurry loop,Feed and flash-gas compressor,compressor,eta_motor,0.95,-,Illustrative assumption - to verify
+Slurry loop,Feed and flash-gas compressor,compressor,cooler_cw_dT_K,10,K,Illustrative assumption - to verify
+Slurry loop,Feed and flash-gas compressor,compressor,maintenance_cost_per_year,600000,USD/yr,Illustrative assumption - to verify
+Slurry loop,Extruder,extruder,sec_kwh_per_t,250,kWh/t PE (shaft),Illustrative assumption - to verify
+Slurry loop,Extruder,extruder,motor_efficiency,0.95,-,Illustrative assumption - to verify
+Slurry loop,Extruder,extruder,melt_T_C,230,C,Illustrative assumption - to verify
+Slurry loop,Extruder,extruder,maintenance_cost_per_year,1200000,USD/yr,Illustrative assumption - to verify
+Gas-phase fluidised bed,Fluidised-bed reactor,reactor,reactor_type,fluidised bed,,Illustrative assumption - to verify
+Gas-phase fluidised bed,Fluidised-bed reactor,reactor,mode,isothermal,,Illustrative assumption - to verify
+Gas-phase fluidised bed,Fluidised-bed reactor,reactor,phase,gas,,Illustrative assumption - to verify
+Gas-phase fluidised bed,Fluidised-bed reactor,reactor,temperature_C,88,C,Illustrative assumption - to verify
+Gas-phase fluidised bed,Fluidised-bed reactor,reactor,pressure_bar,22,bar,Illustrative assumption - to verify
+Gas-phase fluidised bed,Fluidised-bed reactor,reactor,residence_time_h,2.5,h,Illustrative assumption - to verify
+Gas-phase fluidised bed,Fluidised-bed reactor,reactor,catalyst,Ziegler-Natta catalyst,,Illustrative assumption - to verify
+Gas-phase fluidised bed,Fluidised-bed reactor,reactor,catalyst_kg_per_t,0.05,kg/t PE,Illustrative assumption - to verify
+Gas-phase fluidised bed,Fluidised-bed reactor,reactor,dH_reaction_MJ_per_kg,3.6,MJ/kg monomer,Heat of polymerisation of ethylene (~100 kJ/mol) - to verify
+Gas-phase fluidised bed,Fluidised-bed reactor,reactor,maintenance_cost_per_year,1200000,USD/yr,Illustrative assumption - to verify
+Gas-phase fluidised bed,Cycle gas cooler,heat_removal,method,external cooler,,Illustrative assumption - to verify
+Gas-phase fluidised bed,Cycle gas cooler,heat_removal,cw_T_in_C,30,C,Illustrative assumption - to verify
+Gas-phase fluidised bed,Cycle gas cooler,heat_removal,cw_T_out_C,40,C,Illustrative assumption - to verify
+Gas-phase fluidised bed,Cycle gas cooler,heat_removal,maintenance_cost_per_year,400000,USD/yr,Illustrative assumption - to verify
+Gas-phase fluidised bed,Cycle gas compressor,compressor,method,isentropic,,Illustrative assumption - to verify
+Gas-phase fluidised bed,Cycle gas compressor,compressor,throughput_t_per_t_feed,35,t gas/t monomer feed,Illustrative assumption (low per-pass conversion) - to verify
+Gas-phase fluidised bed,Cycle gas compressor,compressor,suction_bar,20,bar,Illustrative assumption - to verify
+Gas-phase fluidised bed,Cycle gas compressor,compressor,inlet_T_C,40,C,Illustrative assumption - to verify
+Gas-phase fluidised bed,Cycle gas compressor,compressor,k_cp_cv,1.24,-,Ethylene heat-capacity ratio (ideal gas) - to verify
+Gas-phase fluidised bed,Cycle gas compressor,compressor,molar_mass_kg_kmol,28.05,kg/kmol,Ethylene molar mass
+Gas-phase fluidised bed,Cycle gas compressor,compressor,stages,1,-,Illustrative assumption - to verify
+Gas-phase fluidised bed,Cycle gas compressor,compressor,eta_isentropic,0.80,-,Illustrative assumption - to verify
+Gas-phase fluidised bed,Cycle gas compressor,compressor,eta_motor,0.95,-,Illustrative assumption - to verify
+Gas-phase fluidised bed,Cycle gas compressor,compressor,cooler_cw_dT_K,10,K,Illustrative assumption - to verify
+Gas-phase fluidised bed,Cycle gas compressor,compressor,maintenance_cost_per_year,900000,USD/yr,Illustrative assumption - to verify
+Gas-phase fluidised bed,Extruder,extruder,sec_kwh_per_t,220,kWh/t PE (shaft),Illustrative assumption - to verify
+Gas-phase fluidised bed,Extruder,extruder,motor_efficiency,0.95,-,Illustrative assumption - to verify
+Gas-phase fluidised bed,Extruder,extruder,melt_T_C,220,C,Illustrative assumption - to verify
+Gas-phase fluidised bed,Extruder,extruder,maintenance_cost_per_year,1200000,USD/yr,Illustrative assumption - to verify
+High-pressure tubular,Tubular reactor,reactor,reactor_type,tubular,,Illustrative assumption - to verify
+High-pressure tubular,Tubular reactor,reactor,mode,non-isothermal (jacket-cooled),,Illustrative assumption - to verify
+High-pressure tubular,Tubular reactor,reactor,phase,supercritical ethylene,,Illustrative assumption - to verify
+High-pressure tubular,Tubular reactor,reactor,temperature_C,280,C (peak),Illustrative assumption - to verify
+High-pressure tubular,Tubular reactor,reactor,pressure_bar,2500,bar,Illustrative assumption - to verify
+High-pressure tubular,Tubular reactor,reactor,residence_time_h,0.02,h,Illustrative assumption - to verify
+High-pressure tubular,Tubular reactor,reactor,catalyst,organic peroxide initiator,,Illustrative assumption - to verify
+High-pressure tubular,Tubular reactor,reactor,catalyst_kg_per_t,0.30,kg/t PE,Illustrative assumption - to verify
+High-pressure tubular,Tubular reactor,reactor,dH_reaction_MJ_per_kg,3.6,MJ/kg monomer,Heat of polymerisation of ethylene (~100 kJ/mol) - to verify
+High-pressure tubular,Tubular reactor,reactor,maintenance_cost_per_year,2000000,USD/yr,Illustrative assumption - to verify
+High-pressure tubular,Reactor jacket,heat_removal,method,jacket,,Illustrative assumption - to verify
+High-pressure tubular,Reactor jacket,heat_removal,cw_T_in_C,30,C,Illustrative assumption - to verify
+High-pressure tubular,Reactor jacket,heat_removal,cw_T_out_C,40,C,Illustrative assumption - to verify
+High-pressure tubular,Reactor jacket,heat_removal,maintenance_cost_per_year,400000,USD/yr,Illustrative assumption - to verify
+High-pressure tubular,Primary and hyper compressors,compressor,method,specific,,Ideal gas invalid at ~2500 bar: specific energy used instead
+High-pressure tubular,Primary and hyper compressors,compressor,throughput_t_per_t_feed,3.0,t gas/t monomer feed,Illustrative assumption (~30% per-pass conversion) - to verify
+High-pressure tubular,Primary and hyper compressors,compressor,specific_kwh_per_t_gas,230,kWh/t gas (electric),Illustrative assumption - to verify
+High-pressure tubular,Primary and hyper compressors,compressor,eta_motor,0.95,-,Illustrative assumption - to verify
+High-pressure tubular,Primary and hyper compressors,compressor,cooler_cw_dT_K,10,K,Illustrative assumption - to verify
+High-pressure tubular,Primary and hyper compressors,compressor,maintenance_cost_per_year,3000000,USD/yr,Illustrative assumption - to verify
+High-pressure tubular,Hot-melt extruder,extruder,sec_kwh_per_t,100,kWh/t PE (shaft),Illustrative assumption (polymer leaves reactor molten) - to verify
+High-pressure tubular,Hot-melt extruder,extruder,motor_efficiency,0.95,-,Illustrative assumption - to verify
+High-pressure tubular,Hot-melt extruder,extruder,melt_T_C,230,C,Illustrative assumption - to verify
+High-pressure tubular,Hot-melt extruder,extruder,maintenance_cost_per_year,800000,USD/yr,Illustrative assumption - to verify
