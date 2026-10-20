@@ -31,6 +31,7 @@
 - The resulting UML/Class diagram is provided below
 - Mock CSV files were populated with educated guesses for the demo purposes.
 - The CSV files could be substituted with more complete databases.
+- Example PDF reports, one per grade, are in the [`output/`](output/) folder. Running the demo regenerates them there.
 
 ## General description
 
